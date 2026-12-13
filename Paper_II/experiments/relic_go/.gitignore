@@ -1,0 +1,5 @@
+# run outputs (MAT files, console logs, exit codes); run_all.m writes them again
+out/
+run_all.log
+figs/log_figs.txt
+figs/hires/

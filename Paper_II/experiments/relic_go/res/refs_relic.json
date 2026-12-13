@@ -1,0 +1,1780 @@
+{
+ "werner2013": {
+  "doi": "10.1016/j.advwatres.2012.03.004",
+  "title": "Seawater intrusion processes, investigation and management: Recent advances and future challenges",
+  "authors": [
+   {
+    "given": "Adrian D.",
+    "family": "Werner"
+   },
+   {
+    "given": "Mark",
+    "family": "Bakker"
+   },
+   {
+    "given": "Vincent E.A.",
+    "family": "Post"
+   },
+   {
+    "given": "Alexander",
+    "family": "Vandenbohede"
+   },
+   {
+    "given": "Chunhui",
+    "family": "Lu"
+   },
+   {
+    "given": "Behzad",
+    "family": "Ataie-Ashtiani"
+   },
+   {
+    "given": "Craig T.",
+    "family": "Simmons"
+   },
+   {
+    "given": "D.A.",
+    "family": "Barry"
+   }
+  ],
+  "year": 2013,
+  "journal": "Advances in Water Resources",
+  "volume": "51",
+  "issue": null,
+  "page": "3-26",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "custodio2010": {
+  "doi": "10.1007/s10040-009-0496-1",
+  "title": "Coastal aquifers of Europe: an overview",
+  "authors": [
+   {
+    "given": "Emilio",
+    "family": "Custodio"
+   }
+  ],
+  "year": 2010,
+  "journal": "Hydrogeology Journal",
+  "volume": "18",
+  "issue": "1",
+  "page": "269-280",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article"
+ },
+ "post2013": {
+  "doi": "10.1038/nature12858",
+  "title": "Offshore fresh groundwater reserves as a global phenomenon",
+  "authors": [
+   {
+    "given": "Vincent E.A.",
+    "family": "Post"
+   },
+   {
+    "given": "Jacobus",
+    "family": "Groen"
+   },
+   {
+    "given": "Henk",
+    "family": "Kooi"
+   },
+   {
+    "given": "Mark",
+    "family": "Person"
+   },
+   {
+    "given": "Shemin",
+    "family": "Ge"
+   },
+   {
+    "given": "W. Mike",
+    "family": "Edmunds"
+   }
+  ],
+  "year": 2013,
+  "journal": "Nature",
+  "volume": "504",
+  "issue": "7478",
+  "page": "71-78",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article"
+ },
+ "kooi2000": {
+  "doi": "10.1029/2000WR900243",
+  "title": "Modes of seawater intrusion during transgressions",
+  "authors": [
+   {
+    "given": "H.",
+    "family": "Kooi"
+   },
+   {
+    "given": "J.",
+    "family": "Groen"
+   },
+   {
+    "given": "A.",
+    "family": "Leijnse"
+   }
+  ],
+  "year": 2000,
+  "journal": "Water Resources Research",
+  "volume": "36",
+  "issue": "12",
+  "page": "3581-3589",
+  "publisher": "American Geophysical Union (AGU)",
+  "type": "journal-article"
+ },
+ "postkooi2003": {
+  "doi": "10.1007/s10040-003-0271-7",
+  "title": "Rates of salinization by free convection in high-permeability sediments: insights from numerical modeling and application to the Dutch coastal area",
+  "authors": [
+   {
+    "given": "Vincent E. A.",
+    "family": "Post"
+   },
+   {
+    "given": "Henk",
+    "family": "Kooi"
+   }
+  ],
+  "year": 2003,
+  "journal": "Hydrogeology Journal",
+  "volume": "11",
+  "issue": "5",
+  "page": "549-559",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article"
+ },
+ "delsman2014": {
+  "doi": "10.5194/hess-18-3891-2014",
+  "title": "Paleo-modeling of coastal saltwater intrusion during the Holocene:  an application to the Netherlands",
+  "authors": [
+   {
+    "given": "J. R.",
+    "family": "Delsman"
+   },
+   {
+    "given": "K. R. M.",
+    "family": "Hu-a-ng"
+   },
+   {
+    "given": "P. C.",
+    "family": "Vos"
+   },
+   {
+    "given": "P. G. B.",
+    "family": "de Louw"
+   },
+   {
+    "given": "G. H. P.",
+    "family": "Oude Essink"
+   },
+   {
+    "given": "P. J.",
+    "family": "Stuyfzand"
+   },
+   {
+    "given": "M. F. P.",
+    "family": "Bierkens"
+   }
+  ],
+  "year": 2014,
+  "journal": "Hydrology and Earth System Sciences",
+  "volume": "18",
+  "issue": "10",
+  "page": "3891-3905",
+  "publisher": "Copernicus GmbH",
+  "type": "journal-article"
+ },
+ "vanengelen2019": {
+  "doi": "10.5194/hess-23-5175-2019",
+  "title": "A three-dimensional palaeohydrogeological reconstruction of the groundwater salinity distribution in the Nile Delta Aquifer",
+  "authors": [
+   {
+    "given": "Joeri",
+    "family": "van Engelen"
+   },
+   {
+    "given": "Jarno",
+    "family": "Verkaik"
+   },
+   {
+    "given": "Jude",
+    "family": "King"
+   },
+   {
+    "given": "Eman R.",
+    "family": "Nofal"
+   },
+   {
+    "given": "Marc F. P.",
+    "family": "Bierkens"
+   },
+   {
+    "given": "Gualbert H. P.",
+    "family": "Oude Essink"
+   }
+  ],
+  "year": 2019,
+  "journal": "Hydrology and Earth System Sciences",
+  "volume": "23",
+  "issue": "12",
+  "page": "5175-5198",
+  "publisher": "Copernicus GmbH",
+  "type": "journal-article"
+ },
+ "meyer2019": {
+  "doi": "10.1029/2018WR023624",
+  "title": "Origin and Dynamics of Saltwater Intrusion in a Regional Aquifer: Combining 3‐D Saltwater Modeling With Geophysical and Geochemical Data",
+  "authors": [
+   {
+    "given": "Rena",
+    "family": "Meyer"
+   },
+   {
+    "given": "Peter",
+    "family": "Engesgaard"
+   },
+   {
+    "given": "Torben O.",
+    "family": "Sonnenborg"
+   }
+  ],
+  "year": 2019,
+  "journal": "Water Resources Research",
+  "volume": "55",
+  "issue": "3",
+  "page": "1792-1813",
+  "publisher": "American Geophysical Union (AGU)",
+  "type": "journal-article"
+ },
+ "larsen2017": {
+  "doi": "10.1038/ngeo2938",
+  "title": "Groundwater salinity influenced by Holocene seawater trapped in incised valleys in the Red River delta plain",
+  "authors": [
+   {
+    "given": "Flemming",
+    "family": "Larsen"
+   },
+   {
+    "given": "Long Vu",
+    "family": "Tran"
+   },
+   {
+    "given": "Hoan",
+    "family": "Van Hoang"
+   },
+   {
+    "given": "Luu Thi",
+    "family": "Tran"
+   },
+   {
+    "given": "Anders Vest",
+    "family": "Christiansen"
+   },
+   {
+    "given": "Nhan Quy",
+    "family": "Pham"
+   }
+  ],
+  "year": 2017,
+  "journal": "Nature Geoscience",
+  "volume": "10",
+  "issue": "5",
+  "page": "376-381",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article"
+ },
+ "han2020": {
+  "doi": "10.1029/2020WR027879",
+  "title": "Groundwater Salinization and Flushing During Glacial‐Interglacial Cycles: Insights From Aquitard Porewater Tracer Profiles in the North China Plain",
+  "authors": [
+   {
+    "given": "Dongmei",
+    "family": "Han"
+   },
+   {
+    "given": "Guoliang",
+    "family": "Cao"
+   },
+   {
+    "given": "Matthew J.",
+    "family": "Currell"
+   },
+   {
+    "given": "Stacey C.",
+    "family": "Priestley"
+   },
+   {
+    "given": "Andrew J.",
+    "family": "Love"
+   }
+  ],
+  "year": 2020,
+  "journal": "Water Resources Research",
+  "volume": "56",
+  "issue": "11",
+  "page": "e2020WR027879",
+  "publisher": "American Geophysical Union (AGU)",
+  "type": "journal-article"
+ },
+ "zheng2026": {
+  "doi": "10.1126/sciadv.ady2322",
+  "title": "Paleo–salt water dominates coastal aquifer salinization: A continental-scale study in China",
+  "authors": [
+   {
+    "given": "Tianyuan",
+    "family": "Zheng"
+   },
+   {
+    "given": "Bo",
+    "family": "Guo"
+   },
+   {
+    "given": "Qinpeng",
+    "family": "Chang"
+   },
+   {
+    "given": "Qiguo",
+    "family": "Sun"
+   },
+   {
+    "given": "Xiaogang",
+    "family": "Chen"
+   },
+   {
+    "given": "Xilai",
+    "family": "Zheng"
+   },
+   {
+    "given": "Jichun",
+    "family": "Wu"
+   },
+   {
+    "given": "Zhihong",
+    "family": "Zheng"
+   },
+   {
+    "given": "Shaobo",
+    "family": "Gao"
+   },
+   {
+    "given": "Chunmiao",
+    "family": "Zheng"
+   },
+   {
+    "given": "Junguo",
+    "family": "Liu"
+   },
+   {
+    "given": "Dong",
+    "family": "Wang"
+   },
+   {
+    "given": "Tao",
+    "family": "Liu"
+   },
+   {
+    "given": "Xiaolei",
+    "family": "Liu"
+   },
+   {
+    "given": "Guangquan",
+    "family": "Chen"
+   },
+   {
+    "given": "Xingyong",
+    "family": "Xu"
+   },
+   {
+    "given": "Bo",
+    "family": "Zhang"
+   },
+   {
+    "given": "Lin",
+    "family": "Zhang"
+   },
+   {
+    "given": "Yajie",
+    "family": "Wu"
+   },
+   {
+    "given": "Olaf",
+    "family": "Kolditz"
+   },
+   {
+    "given": "Jian",
+    "family": "Luo"
+   },
+   {
+    "given": "Alberto",
+    "family": "Guadagnini"
+   }
+  ],
+  "year": 2026,
+  "journal": "Science Advances",
+  "volume": "12",
+  "issue": "21",
+  "page": "eady2322",
+  "publisher": "American Association for the Advancement of Science (AAAS)",
+  "type": "journal-article"
+ },
+ "luwerner2013": {
+  "doi": "10.1016/j.advwatres.2013.05.005",
+  "title": "Timescales of seawater intrusion and retreat",
+  "authors": [
+   {
+    "given": "Chunhui",
+    "family": "Lu"
+   },
+   {
+    "given": "Adrian D.",
+    "family": "Werner"
+   }
+  ],
+  "year": 2013,
+  "journal": "Advances in Water Resources",
+  "volume": "59",
+  "issue": null,
+  "page": "39-51",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "milnes2006": {
+  "doi": "10.1016/j.advwatres.2005.09.004",
+  "title": "Direct simulation of solute recycling in irrigated areas",
+  "authors": [
+   {
+    "given": "Ellen",
+    "family": "Milnes"
+   },
+   {
+    "given": "Pierre",
+    "family": "Perrochet"
+   }
+  ],
+  "year": 2006,
+  "journal": "Advances in Water Resources",
+  "volume": "29",
+  "issue": "8",
+  "page": "1140-1154",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "yechieli2001": {
+  "doi": "10.1017/S0033822200041448",
+  "title": "Radiocarbon in Seawater Intruding into the Israeli Mediterranean Coastal Aquifer",
+  "authors": [
+   {
+    "given": "Y",
+    "family": "Yechieli"
+   },
+   {
+    "given": "O",
+    "family": "Sivan"
+   },
+   {
+    "given": "B",
+    "family": "Lazar"
+   },
+   {
+    "given": "A",
+    "family": "Vengosh"
+   },
+   {
+    "given": "D",
+    "family": "Ronen"
+   },
+   {
+    "given": "B",
+    "family": "Herut"
+   }
+  ],
+  "year": 2001,
+  "journal": "Radiocarbon",
+  "volume": "43",
+  "issue": "2B",
+  "page": "773-781",
+  "publisher": "Cambridge University Press (CUP)",
+  "type": "journal-article"
+ },
+ "sivan2005": {
+  "doi": "10.1016/j.gca.2004.07.023",
+  "title": "Geochemical evolution and timescale of seawater intrusion into the coastal aquifer of Israel",
+  "authors": [
+   {
+    "given": "Orit",
+    "family": "Sivan"
+   },
+   {
+    "given": "Yoseph",
+    "family": "Yechieli"
+   },
+   {
+    "given": "Barak",
+    "family": "Herut"
+   },
+   {
+    "given": "Boaz",
+    "family": "Lazar"
+   }
+  ],
+  "year": 2005,
+  "journal": "Geochimica et Cosmochimica Acta",
+  "volume": "69",
+  "issue": "3",
+  "page": "579-592",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "post2013ages": {
+  "doi": "10.1016/j.advwatres.2013.03.011",
+  "title": "Groundwater ages in coastal aquifers",
+  "authors": [
+   {
+    "given": "Vincent E.A.",
+    "family": "Post"
+   },
+   {
+    "given": "Alexander",
+    "family": "Vandenbohede"
+   },
+   {
+    "given": "Adrian D.",
+    "family": "Werner"
+   },
+   {
+    "given": "",
+    "family": "Maimun"
+   },
+   {
+    "given": "Michael D.",
+    "family": "Teubner"
+   }
+  ],
+  "year": 2013,
+  "journal": "Advances in Water Resources",
+  "volume": "57",
+  "issue": null,
+  "page": "1-11",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "yechieli2019": {
+  "doi": "10.1016/j.epsl.2018.11.028",
+  "title": "Recent seawater intrusion into deep aquifer determined by the radioactive noble-gas isotopes 81Kr and 39Ar",
+  "authors": [
+   {
+    "given": "Yoseph",
+    "family": "Yechieli"
+   },
+   {
+    "given": "Reika",
+    "family": "Yokochi"
+   },
+   {
+    "given": "Michael",
+    "family": "Zilberbrand"
+   },
+   {
+    "given": "Zheng-Tian",
+    "family": "Lu"
+   },
+   {
+    "given": "Roland",
+    "family": "Purtschert"
+   },
+   {
+    "given": "Jürgen",
+    "family": "Sueltenfuss"
+   },
+   {
+    "given": "Wei",
+    "family": "Jiang"
+   },
+   {
+    "given": "Jake",
+    "family": "Zappala"
+   },
+   {
+    "given": "Peter",
+    "family": "Mueller"
+   },
+   {
+    "given": "Ryan",
+    "family": "Bernier"
+   },
+   {
+    "given": "Naama",
+    "family": "Avrahamov"
+   },
+   {
+    "given": "Eilon",
+    "family": "Adar"
+   },
+   {
+    "given": "Firas",
+    "family": "Talhami"
+   },
+   {
+    "given": "Yakov",
+    "family": "Livshitz"
+   },
+   {
+    "given": "Avihu",
+    "family": "Burg"
+   }
+  ],
+  "year": 2019,
+  "journal": "Earth and Planetary Science Letters",
+  "volume": "507",
+  "issue": null,
+  "page": "21-29",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "desaulniers1986": {
+  "doi": "10.1016/0016-7037(86)90137-7",
+  "title": "37Cl-35Cl variations in a diffusion-controlled groundwater system",
+  "authors": [
+   {
+    "given": "Donald E.",
+    "family": "Desaulniers"
+   },
+   {
+    "given": "Ronald S.",
+    "family": "Kaufmann"
+   },
+   {
+    "given": "John A.",
+    "family": "Cherry"
+   },
+   {
+    "given": "Harold W.",
+    "family": "Bentley"
+   }
+  ],
+  "year": 1986,
+  "journal": "Geochimica et Cosmochimica Acta",
+  "volume": "50",
+  "issue": "8",
+  "page": "1757-1764",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "eggenkamp1994": {
+  "doi": "10.1016/0009-2541(94)90022-1",
+  "title": "Preferential diffusion of 35Cl relative to 37Cl in sediments of Kau Bay, Halmahera, Indonesia",
+  "authors": [
+   {
+    "given": "H.G.M.",
+    "family": "Eggenkamp"
+   },
+   {
+    "given": "J.J.",
+    "family": "Middelburg"
+   },
+   {
+    "given": "R.",
+    "family": "Kreulen"
+   }
+  ],
+  "year": 1994,
+  "journal": "Chemical Geology",
+  "volume": "116",
+  "issue": "3-4",
+  "page": "317-325",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "groen2000": {
+  "doi": "10.1016/S0022-1694(00)00235-3",
+  "title": "Salinization processes in paleowaters in coastal sediments of Suriname: evidence from δ37Cl analysis and diffusion modelling",
+  "authors": [
+   {
+    "given": "J",
+    "family": "Groen"
+   },
+   {
+    "given": "J",
+    "family": "Velstra"
+   },
+   {
+    "given": "A.G.C.A",
+    "family": "Meesters"
+   }
+  ],
+  "year": 2000,
+  "journal": "Journal of Hydrology",
+  "volume": "234",
+  "issue": "1-2",
+  "page": "1-20",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "beekman2011": {
+  "doi": "10.1016/j.apgeochem.2010.11.026",
+  "title": "An integrated modelling approach to reconstruct complex solute transport mechanisms – Cl and δ37Cl in pore water of sediments from a former brackish lagoon in The Netherlands",
+  "authors": [
+   {
+    "given": "H.E.",
+    "family": "Beekman"
+   },
+   {
+    "given": "H.G.M.",
+    "family": "Eggenkamp"
+   },
+   {
+    "given": "C.A.J.",
+    "family": "Appelo"
+   }
+  ],
+  "year": 2011,
+  "journal": "Applied Geochemistry",
+  "volume": "26",
+  "issue": "3",
+  "page": "257-268",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "eggenkamp2009": {
+  "doi": "10.1016/j.gca.2009.03.036",
+  "title": "The effect of aqueous diffusion on the fractionation of chlorine and bromine stable isotopes",
+  "authors": [
+   {
+    "given": "H.G.M.",
+    "family": "Eggenkamp"
+   },
+   {
+    "given": "M.L.",
+    "family": "Coleman"
+   }
+  ],
+  "year": 2009,
+  "journal": "Geochimica et Cosmochimica Acta",
+  "volume": "73",
+  "issue": "12",
+  "page": "3539-3548",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "jones1999": {
+  "doi": "10.1007/978-94-017-2969-7_3",
+  "title": "Geochemical Investigations",
+  "authors": [
+   {
+    "given": "B. F.",
+    "family": "Jones"
+   },
+   {
+    "given": "A.",
+    "family": "Vengosh"
+   },
+   {
+    "given": "E.",
+    "family": "Rosenthal"
+   },
+   {
+    "given": "Y.",
+    "family": "Yechieli"
+   }
+  ],
+  "year": 1999,
+  "journal": "Theory and Applications of Transport in Porous Media",
+  "volume": null,
+  "issue": null,
+  "page": "51-71",
+  "publisher": "Springer Netherlands",
+  "type": "book-chapter"
+ },
+ "vengosh2014": {
+  "doi": "10.1016/B978-0-08-095975-7.00909-8",
+  "title": "Salinization and Saline Environments",
+  "authors": [
+   {
+    "given": "A.",
+    "family": "Vengosh"
+   }
+  ],
+  "year": 2014,
+  "journal": "Treatise on Geochemistry",
+  "volume": null,
+  "issue": null,
+  "page": "325-378",
+  "publisher": "Elsevier",
+  "type": "book-chapter"
+ },
+ "mazurek2011": {
+  "doi": "10.1016/j.apgeochem.2011.03.124",
+  "title": "Natural tracer profiles across argillaceous formations",
+  "authors": [
+   {
+    "given": "Martin",
+    "family": "Mazurek"
+   },
+   {
+    "given": "Peter",
+    "family": "Alt-Epping"
+   },
+   {
+    "given": "Adrian",
+    "family": "Bath"
+   },
+   {
+    "given": "Thomas",
+    "family": "Gimmi"
+   },
+   {
+    "given": "H.",
+    "family": "Niklaus Waber"
+   },
+   {
+    "given": "Stéphane",
+    "family": "Buschaert"
+   },
+   {
+    "given": "Pierre De",
+    "family": "Cannière"
+   },
+   {
+    "given": "Mieke De",
+    "family": "Craen"
+   },
+   {
+    "given": "Andreas",
+    "family": "Gautschi"
+   },
+   {
+    "given": "Sébastien",
+    "family": "Savoye"
+   },
+   {
+    "given": "Agnès",
+    "family": "Vinsot"
+   },
+   {
+    "given": "Isabelle",
+    "family": "Wemaere"
+   },
+   {
+    "given": "Laurent",
+    "family": "Wouters"
+   }
+  ],
+  "year": 2011,
+  "journal": "Applied Geochemistry",
+  "volume": "26",
+  "issue": "7",
+  "page": "1035-1064",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "hendry1999": {
+  "doi": "10.1029/1999WR900046",
+  "title": "Implications of the distribution of δD in pore waters for groundwater flow and the timing of geologic events in a thick aquitard system",
+  "authors": [
+   {
+    "given": "M. J.",
+    "family": "Hendry"
+   },
+   {
+    "given": "L. I.",
+    "family": "Wassenaar"
+   }
+  ],
+  "year": 1999,
+  "journal": "Water Resources Research",
+  "volume": "35",
+  "issue": "6",
+  "page": "1751-1760",
+  "publisher": "American Geophysical Union (AGU)",
+  "type": "journal-article"
+ },
+ "kuang2015": {
+  "doi": "10.1002/hyp.10483",
+  "title": "Numerical studies of vertical Cl<sup>−</sup>, δ<sup>2</sup>H and δ<sup>18</sup>O profiles in the aquifer-aquitard system in the Pearl River Delta, China",
+  "authors": [
+   {
+    "given": "Xingxing",
+    "family": "Kuang"
+   },
+   {
+    "given": "Jiu Jimmy",
+    "family": "Jiao"
+   },
+   {
+    "given": "Kun",
+    "family": "Liu"
+   }
+  ],
+  "year": 2015,
+  "journal": "Hydrological Processes",
+  "volume": "29",
+  "issue": "19",
+  "page": "4199-4209",
+  "publisher": "Wiley",
+  "type": "journal-article"
+ },
+ "neupauer1999": {
+  "doi": "10.1029/1999WR900190",
+  "title": "Adjoint method for obtaining backward‐in‐time location and travel time probabilities of a conservative groundwater contaminant",
+  "authors": [
+   {
+    "given": "Roseanna M.",
+    "family": "Neupauer"
+   },
+   {
+    "given": "John L.",
+    "family": "Wilson"
+   }
+  ],
+  "year": 1999,
+  "journal": "Water Resources Research",
+  "volume": "35",
+  "issue": "11",
+  "page": "3389-3398",
+  "publisher": "American Geophysical Union (AGU)",
+  "type": "journal-article"
+ },
+ "goode1996": {
+  "doi": "10.1029/95WR03401",
+  "title": "Direct Simulation of Groundwater Age",
+  "authors": [
+   {
+    "given": "Daniel J.",
+    "family": "Goode"
+   }
+  ],
+  "year": 1996,
+  "journal": "Water Resources Research",
+  "volume": "32",
+  "issue": "2",
+  "page": "289-296",
+  "publisher": "American Geophysical Union (AGU)",
+  "type": "journal-article"
+ },
+ "varni1998": {
+  "doi": "10.1029/98WR02536",
+  "title": "Simulation of groundwater age distributions",
+  "authors": [
+   {
+    "given": "Marcelo",
+    "family": "Varni"
+   },
+   {
+    "given": "Jesús",
+    "family": "Carrera"
+   }
+  ],
+  "year": 1998,
+  "journal": "Water Resources Research",
+  "volume": "34",
+  "issue": "12",
+  "page": "3271-3281",
+  "publisher": "American Geophysical Union (AGU)",
+  "type": "journal-article"
+ },
+ "cornaton2006": {
+  "doi": "10.1016/j.advwatres.2005.10.009",
+  "title": "Groundwater age, life expectancy and transit time distributions in advective–dispersive systems: 1. Generalized reservoir theory",
+  "authors": [
+   {
+    "given": "F.",
+    "family": "Cornaton"
+   },
+   {
+    "given": "P.",
+    "family": "Perrochet"
+   }
+  ],
+  "year": 2006,
+  "journal": "Advances in Water Resources",
+  "volume": "29",
+  "issue": "9",
+  "page": "1267-1291",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "eriksson1971": {
+  "doi": "10.1146/annurev.es.02.110171.000435",
+  "title": "Compartment Models and Reservoir Theory",
+  "authors": [
+   {
+    "given": "Erik",
+    "family": "Eriksson"
+   }
+  ],
+  "year": 1971,
+  "journal": "Annual Review of Ecology and Systematics",
+  "volume": "2",
+  "issue": "1",
+  "page": "67-84",
+  "publisher": "Annual Reviews",
+  "type": "journal-article"
+ },
+ "bolin1973": {
+  "doi": "10.1111/j.2153-3490.1973.tb01594.x",
+  "title": "A note on the concepts of age distribution and transit time in natural reservoirs",
+  "authors": [
+   {
+    "given": "BERT",
+    "family": "BOLIN"
+   },
+   {
+    "given": "HENNING",
+    "family": "RODHE"
+   }
+  ],
+  "year": 1973,
+  "journal": "Tellus",
+  "volume": "25",
+  "issue": "1",
+  "page": "58-62",
+  "publisher": "Stockholm University Press",
+  "type": "journal-article"
+ },
+ "jacquez1993": {
+  "doi": "10.1137/1035003",
+  "title": "Qualitative Theory of Compartmental Systems",
+  "authors": [
+   {
+    "given": "John A.",
+    "family": "Jacquez"
+   },
+   {
+    "given": "Carl P.",
+    "family": "Simon"
+   }
+  ],
+  "year": 1993,
+  "journal": "SIAM Review",
+  "volume": "35",
+  "issue": "1",
+  "page": "43-79",
+  "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+  "type": "journal-article"
+ },
+ "prather1994": {
+  "doi": "10.1029/94GL00840",
+  "title": "Lifetimes and eigenstates in atmospheric chemistry",
+  "authors": [
+   {
+    "given": "Michael J.",
+    "family": "Prather"
+   }
+  ],
+  "year": 1994,
+  "journal": "Geophysical Research Letters",
+  "volume": "21",
+  "issue": "9",
+  "page": "801-804",
+  "publisher": "American Geophysical Union (AGU)",
+  "type": "journal-article"
+ },
+ "chapman2005": {
+  "doi": "10.1029/2005WR004224",
+  "title": "Plume persistence due to aquitard back diffusion following dense nonaqueous phase liquid source removal or isolation",
+  "authors": [
+   {
+    "given": "Steven W.",
+    "family": "Chapman"
+   },
+   {
+    "given": "Beth L.",
+    "family": "Parker"
+   }
+  ],
+  "year": 2005,
+  "journal": "Water Resources Research",
+  "volume": "41",
+  "issue": "12",
+  "page": "2005WR004224",
+  "publisher": "American Geophysical Union (AGU)",
+  "type": "journal-article"
+ },
+ "yang2015": {
+  "doi": "10.1021/es5045634",
+  "title": "Back Diffusion from Thin Low Permeability Zones",
+  "authors": [
+   {
+    "given": "Minjune",
+    "family": "Yang"
+   },
+   {
+    "given": "Michael D.",
+    "family": "Annable"
+   },
+   {
+    "given": "James W.",
+    "family": "Jawitz"
+   }
+  ],
+  "year": 2015,
+  "journal": "Environmental Science &amp; Technology",
+  "volume": "49",
+  "issue": "1",
+  "page": "415-422",
+  "publisher": "American Chemical Society (ACS)",
+  "type": "journal-article"
+ },
+ "sudicky1981": {
+  "doi": "10.1029/WR017i004p01060",
+  "title": "Carbon 14 dating of groundwater in confined aquifers: Implications of aquitard diffusion",
+  "authors": [
+   {
+    "given": "E. A.",
+    "family": "Sudicky"
+   },
+   {
+    "given": "E. O.",
+    "family": "Frind"
+   }
+  ],
+  "year": 1981,
+  "journal": "Water Resources Research",
+  "volume": "17",
+  "issue": "4",
+  "page": "1060-1064",
+  "publisher": "American Geophysical Union (AGU)",
+  "type": "journal-article"
+ },
+ "bethke2002": {
+  "doi": "10.1130/0091-7613(2002)030<0107:POGA>2.0.CO;2",
+  "title": "Paradox of groundwater age",
+  "authors": [
+   {
+    "given": "Craig M.",
+    "family": "Bethke"
+   },
+   {
+    "given": "Thomas M.",
+    "family": "Johnson"
+   }
+  ],
+  "year": 2002,
+  "journal": "Geology",
+  "volume": "30",
+  "issue": "2",
+  "page": "107",
+  "publisher": "Geological Society of America",
+  "type": "journal-article"
+ },
+ "manski2003": {
+  "doi": "10.1007/b97478",
+  "title": "Partial Identification of Probability Distributions",
+  "authors": [],
+  "year": 2003,
+  "journal": "Springer Series in Statistics",
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "publisher": "Springer-Verlag",
+  "type": "book"
+ },
+ "tamer2010": {
+  "doi": "10.1146/annurev.economics.050708.143401",
+  "title": "Partial Identification in Econometrics",
+  "authors": [
+   {
+    "given": "Elie",
+    "family": "Tamer"
+   }
+  ],
+  "year": 2010,
+  "journal": "Annual Review of Economics",
+  "volume": "2",
+  "issue": "1",
+  "page": "167-195",
+  "publisher": "Annual Reviews",
+  "type": "journal-article"
+ },
+ "marchuk1995": {
+  "doi": "10.1007/978-94-017-0621-6",
+  "title": "Adjoint Equations and Analysis of Complex Systems",
+  "authors": [
+   {
+    "given": "Guri I.",
+    "family": "Marchuk"
+   }
+  ],
+  "year": 1995,
+  "journal": "",
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "publisher": "Springer Netherlands",
+  "type": "book"
+ },
+ "voss1987": {
+  "doi": "10.1029/WR023i010p01851",
+  "title": "Variable density flow and solute transport simulation of regional aquifers containing a narrow freshwater‐saltwater transition zone",
+  "authors": [
+   {
+    "given": "Clifford I.",
+    "family": "Voss"
+   },
+   {
+    "given": "William R.",
+    "family": "Souza"
+   }
+  ],
+  "year": 1987,
+  "journal": "Water Resources Research",
+  "volume": "23",
+  "issue": "10",
+  "page": "1851-1866",
+  "publisher": "American Geophysical Union (AGU)",
+  "type": "journal-article"
+ },
+ "berman1994": {
+  "doi": "10.1137/1.9781611971262",
+  "title": "Nonnegative Matrices in the Mathematical Sciences",
+  "authors": [
+   {
+    "given": "Abraham",
+    "family": "Berman"
+   },
+   {
+    "given": "Robert J.",
+    "family": "Plemmons"
+   }
+  ],
+  "year": 1994,
+  "journal": "",
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "publisher": "Society for Industrial and Applied Mathematics",
+  "type": "monograph"
+ },
+ "varga2000": {
+  "doi": "10.1007/978-3-642-05156-2",
+  "title": "Matrix Iterative Analysis",
+  "authors": [
+   {
+    "given": "Richard S.",
+    "family": "Varga"
+   }
+  ],
+  "year": 2000,
+  "journal": "Springer Series in Computational Mathematics",
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "publisher": "Springer Berlin Heidelberg",
+  "type": "book"
+ },
+ "lemmens2012": {
+  "doi": "10.1017/CBO9781139026079",
+  "title": "Nonlinear Perron–Frobenius Theory",
+  "authors": [
+   {
+    "given": "Bas",
+    "family": "Lemmens"
+   },
+   {
+    "given": "Roger",
+    "family": "Nussbaum"
+   }
+  ],
+  "year": 2012,
+  "journal": "",
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "publisher": "Cambridge University Press",
+  "type": "monograph"
+ },
+ "protter1984": {
+  "doi": "10.1007/978-1-4612-5282-5",
+  "title": "Maximum Principles in Differential Equations",
+  "authors": [
+   {
+    "given": "Murray H.",
+    "family": "Protter"
+   },
+   {
+    "given": "Hans F.",
+    "family": "Weinberger"
+   }
+  ],
+  "year": 1984,
+  "journal": "",
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "publisher": "Springer New York",
+  "type": "book"
+ },
+ "reddy1994": {
+  "doi": "10.1137/S0036139993246982",
+  "title": "Pseudospectra of the Convection-Diffusion Operator",
+  "authors": [
+   {
+    "given": "Satish C.",
+    "family": "Reddy"
+   },
+   {
+    "given": "Lloyd N.",
+    "family": "Trefethen"
+   }
+  ],
+  "year": 1994,
+  "journal": "SIAM Journal on Applied Mathematics",
+  "volume": "54",
+  "issue": "6",
+  "page": "1634-1649",
+  "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+  "type": "journal-article"
+ },
+ "eymard2000": {
+  "doi": "10.1016/S1570-8659(00)07005-8",
+  "title": "Finite volume methods",
+  "authors": [
+   {
+    "given": "Robert",
+    "family": "Eymard"
+   },
+   {
+    "given": "Thierry",
+    "family": "Gallouët"
+   },
+   {
+    "given": "Raphaèle",
+    "family": "Herbin"
+   }
+  ],
+  "year": 2000,
+  "journal": "Handbook of Numerical Analysis",
+  "volume": null,
+  "issue": null,
+  "page": "713-1018",
+  "publisher": "Elsevier",
+  "type": "book-chapter"
+ },
+ "brouwer1911": {
+  "doi": "10.1007/BF01456931",
+  "title": "Über Abbildung von Mannigfaltigkeiten",
+  "authors": [
+   {
+    "given": "L. E. J.",
+    "family": "Brouwer"
+   }
+  ],
+  "year": 1911,
+  "journal": "Mathematische Annalen",
+  "volume": "71",
+  "issue": "1",
+  "page": "97-115",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article"
+ },
+ "rota1960": {
+  "doi": "10.1016/S1385-7258(60)50046-1",
+  "title": "A note on the joint spectral radius",
+  "authors": [
+   {
+    "given": "Gian–Carlo",
+    "family": "Rota"
+   },
+   {
+    "given": "W.",
+    "family": "Gilbert Strang"
+   }
+  ],
+  "year": 1960,
+  "journal": "Indagationes Mathematicae (Proceedings)",
+  "volume": "63",
+  "issue": null,
+  "page": "379-381",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "jungers2009": {
+  "doi": "10.1007/978-3-540-95980-9",
+  "title": "The Joint Spectral Radius",
+  "authors": [
+   {
+    "given": "Raphaël",
+    "family": "Jungers"
+   }
+  ],
+  "year": 2009,
+  "journal": "Lecture Notes in Control and Information Sciences",
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "publisher": "Springer Berlin Heidelberg",
+  "type": "book"
+ },
+ "blondel2009": {
+  "doi": "10.1137/080723764",
+  "title": "Polynomial-Time Computation of the Joint Spectral Radius for Some Sets of Nonnegative Matrices",
+  "authors": [
+   {
+    "given": "Vincent D.",
+    "family": "Blondel"
+   },
+   {
+    "given": "Yurii",
+    "family": "Nesterov"
+   }
+  ],
+  "year": 2010,
+  "journal": "SIAM Journal on Matrix Analysis and Applications",
+  "volume": "31",
+  "issue": "3",
+  "page": "865-876",
+  "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+  "type": "journal-article"
+ },
+ "nesterov2013": {
+  "doi": "10.1137/110850967",
+  "title": "Optimizing the Spectral Radius",
+  "authors": [
+   {
+    "given": "Y.",
+    "family": "Nesterov"
+   },
+   {
+    "given": "V. Y.",
+    "family": "Protasov"
+   }
+  ],
+  "year": 2013,
+  "journal": "SIAM Journal on Matrix Analysis and Applications",
+  "volume": "34",
+  "issue": "3",
+  "page": "999-1013",
+  "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+  "type": "journal-article"
+ },
+ "gaubert2004": {
+  "doi": "10.1090/S0002-9947-04-03470-1",
+  "title": "The Perron-Frobenius theorem for homogeneous, monotone functions",
+  "authors": [
+   {
+    "given": "Stéphane",
+    "family": "Gaubert"
+   },
+   {
+    "given": "Jeremy",
+    "family": "Gunawardena"
+   }
+  ],
+  "year": 2004,
+  "journal": "Transactions of the American Mathematical Society",
+  "volume": "356",
+  "issue": "12",
+  "page": "4931-4950",
+  "publisher": "American Mathematical Society (AMS)",
+  "type": "journal-article"
+ },
+ "collatz1942": {
+  "doi": "10.1007/BF01180013",
+  "title": "Einschließungssatz für die charakteristischen Zahlen von Matrizen",
+  "authors": [
+   {
+    "given": "L.",
+    "family": "Collatz"
+   }
+  ],
+  "year": 1942,
+  "journal": "Mathematische Zeitschrift",
+  "volume": "48",
+  "issue": "1",
+  "page": "221-226",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article"
+ },
+ "wielandt1950": {
+  "doi": "10.1007/BF02230720",
+  "title": "Unzerlegbare, nicht negative Matrizen",
+  "authors": [
+   {
+    "given": "Helmut",
+    "family": "Wielandt"
+   }
+  ],
+  "year": 1950,
+  "journal": "Mathematische Zeitschrift",
+  "volume": "52",
+  "issue": "1",
+  "page": "642-648",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article"
+ },
+ "ciarlet1970": {
+  "doi": "10.1007/BF01844166",
+  "title": "Discrete maximum principle for finite-difference operators",
+  "authors": [
+   {
+    "given": "Philippe G.",
+    "family": "Ciarlet"
+   }
+  ],
+  "year": 1970,
+  "journal": "Aequationes Mathematicae",
+  "volume": "4",
+  "issue": "3",
+  "page": "338-352",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article"
+ },
+ "kooi2001": {
+  "doi": "10.1016/S0022-1694(01)00354-7",
+  "title": "Offshore continuation of coastal groundwater systems; predictions using sharp-interface approximations and variable-density flow modelling",
+  "authors": [
+   {
+    "given": "H",
+    "family": "Kooi"
+   },
+   {
+    "given": "J",
+    "family": "Groen"
+   }
+  ],
+  "year": 2001,
+  "journal": "Journal of Hydrology",
+  "volume": "246",
+  "issue": "1-4",
+  "page": "19-35",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "legal2013": {
+  "doi": "10.1016/j.proeps.2013.03.158",
+  "title": "Modeling Cl− Concentration and δ37Cl Profiles in Porewater Across a 250m-thick Indurated Argillite at the Tournemire URL (France)",
+  "authors": [
+   {
+    "given": "Le Gal La Salle",
+    "family": "Corinne"
+   },
+   {
+    "given": "Matray",
+    "family": "Jean-Michel"
+   },
+   {
+    "given": "Bensenouci",
+    "family": "Fethi"
+   },
+   {
+    "given": "Michelot",
+    "family": "Jean-Luc"
+   },
+   {
+    "given": "Dauzères",
+    "family": "Alexandre"
+   },
+   {
+    "given": "Wittebroodt",
+    "family": "Charles"
+   },
+   {
+    "given": "Frape",
+    "family": "Shaun"
+   },
+   {
+    "given": "Shouakar-Stashe",
+    "family": "Orphan"
+   },
+   {
+    "given": "Rebeix",
+    "family": "Romain"
+   },
+   {
+    "given": "Lancelot",
+    "family": "Joël"
+   }
+  ],
+  "year": 2013,
+  "journal": "Procedia Earth and Planetary Science",
+  "volume": "7",
+  "issue": null,
+  "page": "471-474",
+  "publisher": "Elsevier BV",
+  "type": "journal-article"
+ },
+ "cenameri2016": {
+  "doi": "10.12681/bgsg.11772",
+  "title": "ASSESSMENT OF SEAWATER INTRUSION IN FUSHE KUQE AQUIFER, ALBANIA",
+  "authors": [
+   {
+    "given": "S.",
+    "family": "Cenameri"
+   },
+   {
+    "given": "A.",
+    "family": "Beqiraj"
+   }
+  ],
+  "year": 2017,
+  "journal": "Bulletin of the Geological Society of Greece",
+  "volume": "50",
+  "issue": "2",
+  "page": "665",
+  "publisher": "National Documentation Centre (EKT)",
+  "type": "journal-article"
+ },
+ "cenameri2018": {
+  "doi": "10.17265/2162-5263/2018.09.001",
+  "title": "A Preliminary Geochemical and Isotopic Appraisal of Sea Water Intrusion in the Fushë Kuqe Aquifer (Northwestern Albania)",
+  "authors": [
+   {
+    "given": "",
+    "family": "Sabina Cenameri"
+   },
+   {
+    "given": "",
+    "family": "Arjan Beqiraj"
+   }
+  ],
+  "year": 2018,
+  "journal": "Journal of Environmental Science and Engineering B",
+  "volume": "7",
+  "issue": "9",
+  "page": null,
+  "publisher": "David Publishing Company",
+  "type": "journal-article"
+ },
+ "raco2022": {
+  "doi": "10.12911/22998993/151073",
+  "title": "Use of Multivariate Statistical Analysis of Hydrochemical Data for the Identification of the Geochemical Processes in the Tirana-Fushe Kuqe Alluvial Aquifer, North-Western Albania",
+  "authors": [
+   {
+    "given": "Endri",
+    "family": "Raço"
+   },
+   {
+    "given": "Arjan",
+    "family": "Beqiraj"
+   },
+   {
+    "given": "Sabina",
+    "family": "Cenameri"
+   },
+   {
+    "given": "Aurela",
+    "family": "Jahja"
+   }
+  ],
+  "year": 2022,
+  "journal": "Journal of Ecological Engineering",
+  "volume": "23",
+  "issue": "8",
+  "page": "326-339",
+  "publisher": "WNGB Scientific Publishing House Sp. z o.o.",
+  "type": "journal-article"
+ },
+ "kumanova2014": {
+  "doi": "10.1007/s10040-014-1097-1",
+  "title": "Recharge and sustainability of a coastal aquifer in northern Albania",
+  "authors": [
+   {
+    "given": "X.",
+    "family": "Kumanova"
+   },
+   {
+    "given": "S.",
+    "family": "Marku"
+   },
+   {
+    "given": "S.",
+    "family": "Fröjdö"
+   },
+   {
+    "given": "G.",
+    "family": "Jacks"
+   }
+  ],
+  "year": 2014,
+  "journal": "Hydrogeology Journal",
+  "volume": "22",
+  "issue": "4",
+  "page": "883-892",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article"
+ },
+ "parkhurst2013": {
+  "doi": "10.3133/tm6A43",
+  "title": "Description of input and examples for PHREEQC version 3: A computer program for speciation, batch-reaction, one-dimensional transport, and inverse geochemical calculations",
+  "authors": [
+   {
+    "given": "David L.",
+    "family": "Parkhurst"
+   },
+   {
+    "given": "C.A.J.",
+    "family": "Appelo"
+   }
+  ],
+  "year": 2013,
+  "journal": "Techniques and Methods",
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "publisher": "US Geological Survey",
+  "type": "report-component"
+ },
+ "morris1967": {
+  "doi": "10.3133/wsp1839D",
+  "title": "Summary of hydrologic and physical properties of rock and soil materials, as analyzed by the hydrologic laboratory of the U.S. Geological Survey, 1948-60",
+  "authors": [],
+  "year": 1967,
+  "journal": "",
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "publisher": "US Geological Survey",
+  "type": "report"
+ },
+ "barone1990": {
+  "doi": "10.1139/t90-021",
+  "title": "Laboratory determination of chloride diffusion coefficient in an intact shale",
+  "authors": [
+   {
+    "given": "F. S.",
+    "family": "Barone"
+   },
+   {
+    "given": "R. K.",
+    "family": "Rowe"
+   },
+   {
+    "given": "R. M.",
+    "family": "Quigley"
+   }
+  ],
+  "year": 1990,
+  "journal": "Canadian Geotechnical Journal",
+  "volume": "27",
+  "issue": "2",
+  "page": "177-184",
+  "publisher": "Canadian Science Publishing",
+  "type": "journal-article"
+ },
+ "eftimi2023": {
+  "doi": "10.3390/hydrology10100193",
+  "title": "Hydrogeological Aspects of the Municipal Water Supply of Albania: Situation and Problems",
+  "authors": [
+   {
+    "given": "Romeo",
+    "family": "Eftimi"
+   },
+   {
+    "given": "Kastriot",
+    "family": "Shehu"
+   },
+   {
+    "given": "Franko",
+    "family": "Sara"
+   }
+  ],
+  "year": 2023,
+  "journal": "Hydrology",
+  "volume": "10",
+  "issue": "10",
+  "page": "193",
+  "publisher": "MDPI AG",
+  "type": "journal-article"
+ }
+}

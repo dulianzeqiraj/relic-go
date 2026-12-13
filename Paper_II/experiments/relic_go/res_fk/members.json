@@ -1,0 +1,73 @@
+{
+ "about": "Members of the two calibrated ensembles that the sections were cut for, as draws of chloride_fk/results/calib_prior_draws.csv (1-based). A section is cut for the member at a percentile of the area of the deep wedge; members often share that area, and this file records which of them was taken. The code checks that each listed member has the area of its percentile. u is the uniform number of the systematic resample of the chloride study (member k is the first draw whose cumulative weight reaches (u + k - 1)/2000, chloride_fk/results/post_idx.csv); the open coast is resampled with the same u.",
+ "u": 0.8050029237453802,
+ "lagoon_p": {
+  "p05": 8254,
+  "p50": 8283,
+  "p95": 14728
+ },
+ "lagoon_pick": {
+  "05": 8254,
+  "50": 8283,
+  "95": 14728
+ },
+ "open_pick": {
+  "05": 18920,
+  "50": 11936,
+  "95": 17700
+ },
+ "lagoon_el": [
+  14372,
+  12132,
+  13845,
+  18988,
+  14840,
+  17877,
+  17923,
+  5541,
+  14086,
+  16485,
+  9548,
+  10517,
+  8283,
+  11162,
+  19450,
+  3163,
+  17040,
+  11517,
+  12244,
+  3670,
+  2004,
+  11514,
+  10263,
+  10983,
+  5160
+ ],
+ "open_eo": [
+  10809,
+  6525,
+  17298,
+  15292,
+  10970,
+  247,
+  4996,
+  15882,
+  18307,
+  9546,
+  11679,
+  2768,
+  11936,
+  3288,
+  15984,
+  2572,
+  7161,
+  17871,
+  3982,
+  9430,
+  7002,
+  4904,
+  10449,
+  6112,
+  6825
+ ]
+}
